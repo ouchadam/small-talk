@@ -26,7 +26,7 @@ jobs:
       - run: npm ci
         working-directory: ./tools/beta-release/
 
-      - uses: actions/github-script@v6
+      - uses: actions/github-script@v9
         with:
           github-token: ${{ secrets.MY_PAT }}
           script: |
