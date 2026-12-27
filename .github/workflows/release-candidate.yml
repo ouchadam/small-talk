@@ -46,7 +46,7 @@ jobs:
           ./tools/generate-release.sh "${{ secrets.STORE_PASS }}"
           ./tools/generate-fdroid-release.sh "${{ secrets.FDROID_STORE_PASS }}"
 
-      - uses: actions/github-script@v6
+      - uses: actions/github-script@v9
         with:
           github-token: ${{ secrets.MY_PAT }}
           script: |
